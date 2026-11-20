@@ -1,0 +1,13 @@
+,analyse,n WALK,n non-WALK,estimation,IC95 bas,IC95 haut
+Sensibilité,toutes les secondes,266,26,0.985,0.966,1.0
+Spécificité,toutes les secondes,266,26,1.0,1.0,1.0
+VPP,toutes les secondes,266,26,1.0,1.0,1.0
+Exactitude,toutes les secondes,266,26,0.986,0.969,1.0
+F1,toutes les secondes,266,26,0.992,0.983,1.0
+Kappa,toutes les secondes,266,26,0.921,0.708,1.0
+Sensibilité,sans ±1 s autour des transitions,252,5,0.996,0.988,1.0
+Spécificité,sans ±1 s autour des transitions,252,5,1.0,1.0,1.0
+VPP,sans ±1 s autour des transitions,252,5,1.0,1.0,1.0
+Exactitude,sans ±1 s autour des transitions,252,5,0.996,0.988,1.0
+F1,sans ±1 s autour des transitions,252,5,0.998,0.994,1.0
+Kappa,sans ±1 s autour des transitions,252,5,0.907,0.0,1.0

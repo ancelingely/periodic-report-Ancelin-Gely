@@ -1,0 +1,31 @@
+,analysis,n WALK,n non-WALK,estimate,95% CI low,95% CI high
+Sensitivity,test 1,286,93,0.962,0.923,0.992
+Specificity,test 1,286,93,0.903,0.78,0.986
+PPV,test 1,286,93,0.968,0.931,0.997
+Accuracy,test 1,286,93,0.947,0.905,0.982
+F1,test 1,286,93,0.965,0.934,0.989
+Kappa,test 1,286,93,0.859,0.733,0.943
+Sensitivity,"test 1, without ±1 s around transitions",191,43,0.995,0.983,1.0
+Specificity,"test 1, without ±1 s around transitions",191,43,0.884,0.655,1.0
+PPV,"test 1, without ±1 s around transitions",191,43,0.974,0.937,1.0
+Accuracy,"test 1, without ±1 s around transitions",191,43,0.974,0.94,0.996
+F1,"test 1, without ±1 s around transitions",191,43,0.984,0.963,0.998
+Kappa,"test 1, without ±1 s around transitions",191,43,0.911,0.75,0.986
+Sensitivity,test 2,266,26,0.989,0.969,1.0
+Specificity,test 2,266,26,1.0,1.0,1.0
+PPV,test 2,266,26,1.0,1.0,1.0
+Accuracy,test 2,266,26,0.99,0.973,1.0
+F1,test 2,266,26,0.994,0.984,1.0
+Kappa,test 2,266,26,0.94,0.722,1.0
+Sensitivity,tests 1 + 2,552,119,0.975,0.95,0.992
+Specificity,tests 1 + 2,552,119,0.924,0.821,0.987
+PPV,tests 1 + 2,552,119,0.984,0.962,0.998
+Accuracy,tests 1 + 2,552,119,0.966,0.937,0.985
+F1,tests 1 + 2,552,119,0.979,0.961,0.992
+Kappa,tests 1 + 2,552,119,0.884,0.79,0.943
+Sensitivity,"tests 1 + 2, without ±1 s around transitions",443,48,0.995,0.989,1.0
+Specificity,"tests 1 + 2, without ±1 s around transitions",443,48,0.896,0.72,1.0
+PPV,"tests 1 + 2, without ±1 s around transitions",443,48,0.989,0.971,1.0
+Accuracy,"tests 1 + 2, without ±1 s around transitions",443,48,0.986,0.969,0.998
+F1,"tests 1 + 2, without ±1 s around transitions",443,48,0.992,0.983,0.999
+Kappa,"tests 1 + 2, without ±1 s around transitions",443,48,0.917,0.796,0.983

@@ -1,0 +1,25 @@
+,analyse,n WALK,n non-WALK,estimation,IC95 bas,IC95 haut
+Sensibilité,test 1,286,93,0.955,0.908,0.99
+Spécificité,test 1,286,93,0.882,0.759,0.967
+VPP,test 1,286,93,0.961,0.923,0.992
+Exactitude,test 1,286,93,0.937,0.892,0.974
+F1,test 1,286,93,0.958,0.924,0.984
+Kappa,test 1,286,93,0.83,0.699,0.92
+Sensibilité,test 2,266,26,0.985,0.966,1.0
+Spécificité,test 2,266,26,1.0,1.0,1.0
+VPP,test 2,266,26,1.0,1.0,1.0
+Exactitude,test 2,266,26,0.986,0.969,1.0
+F1,test 2,266,26,0.992,0.983,1.0
+Kappa,test 2,266,26,0.921,0.708,1.0
+Sensibilité,tests 1 + 2,552,119,0.969,0.942,0.99
+Spécificité,tests 1 + 2,552,119,0.908,0.805,0.972
+VPP,tests 1 + 2,552,119,0.98,0.958,0.995
+Exactitude,tests 1 + 2,552,119,0.958,0.93,0.981
+F1,tests 1 + 2,552,119,0.974,0.956,0.989
+Kappa,tests 1 + 2,552,119,0.86,0.759,0.929
+Sensibilité,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.993,0.983,1.0
+Spécificité,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.896,0.72,1.0
+VPP,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.989,0.971,1.0
+Exactitude,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.984,0.965,0.996
+F1,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.991,0.981,0.998
+Kappa,"tests 1 + 2, sans ±1 s autour des transitions",443,48,0.906,0.781,0.976

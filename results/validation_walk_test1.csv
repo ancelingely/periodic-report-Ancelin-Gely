@@ -1,0 +1,19 @@
+,analysis,n WALK,n non-WALK,estimate,95% CI low,95% CI high
+Sensitivity,all seconds,286,93,0.93,0.883,0.968
+Specificity,all seconds,286,93,0.957,0.881,1.0
+PPV,all seconds,286,93,0.985,0.966,1.0
+Accuracy,all seconds,286,93,0.937,0.902,0.966
+F1,all seconds,286,93,0.957,0.929,0.978
+Kappa,all seconds,286,93,0.838,0.732,0.902
+Sensitivity,without ±1 s around transitions,191,43,0.99,0.973,1.0
+Specificity,without ±1 s around transitions,191,43,0.977,0.893,1.0
+PPV,without ±1 s around transitions,191,43,0.995,0.984,1.0
+Accuracy,without ±1 s around transitions,191,43,0.987,0.97,1.0
+F1,without ±1 s around transitions,191,43,0.992,0.982,1.0
+Kappa,without ±1 s around transitions,191,43,0.958,0.882,1.0
+Sensitivity,without changes of direction,283,87,0.94,0.901,0.972
+Specificity,without changes of direction,283,87,0.966,0.896,1.0
+PPV,without changes of direction,283,87,0.989,0.971,1.0
+Accuracy,without changes of direction,283,87,0.946,0.919,0.97
+F1,without changes of direction,283,87,0.964,0.942,0.982
+Kappa,without changes of direction,283,87,0.858,0.77,0.909
